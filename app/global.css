@@ -5,7 +5,14 @@
 
 @font-face {
     font-family: 'CustomMontserrat';
-    src: url('/Montserrat-Regular.ttf') format('truetype');
+    src: url('/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CustomMont';
+    src: url('/Montserrat/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
 }

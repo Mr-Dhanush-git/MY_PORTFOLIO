@@ -124,7 +124,7 @@ const Cursor = () => {
     />   
 
 
-    <div
+    {/* <div
         ref = {nameRef}
         className='z-[110] 
         absolute 
@@ -138,7 +138,7 @@ const Cursor = () => {
         >
         Dhanush
 
-    </div>
+    </div> */}
 
     </>
 
