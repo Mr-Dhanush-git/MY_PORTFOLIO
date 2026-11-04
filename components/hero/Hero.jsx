@@ -5,7 +5,7 @@ import Heromodel from './Heromodel'
 
 const Hero = () => {
   return (
-    <section className='relative min-h-screen'>
+    <section className='relative min-h-screen bg-amber-300'>
       <HeroCard/>
       <Heromodel/>
     </section>

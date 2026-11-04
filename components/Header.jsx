@@ -72,7 +72,6 @@ const Header = () => {
         <div className='relative top-1 overflow-hidden '>
 
           <span className='text-[16px] text-transparent italic block whitespace-nowrap'>
-            {roles[roles.length - 1]}
           </span>
 
           <div 

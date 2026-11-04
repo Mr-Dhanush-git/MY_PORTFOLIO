@@ -3,7 +3,7 @@ import About from '../../components/about/About'
 
 const page = () => {
   return (
-    <div>
+    <div className=''>
       <About/>
     </div>
   )

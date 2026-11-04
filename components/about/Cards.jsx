@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { aboutCards } from '../../constants/node';
+import Scroll from './Scroll';
 
 const Cards = () => {
   return (
@@ -31,6 +32,9 @@ const Cards = () => {
         <p>{aboutCards[4].content}</p>
       </div>
 
+      <div className='svg'>
+        <Scroll/>
+      </div>
     </div>
   );
 };

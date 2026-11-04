@@ -6,10 +6,9 @@ import Cards from './Cards'
 
 const About = () => {
   return (
-    <div className=''>
+    <div>
       <Heading/>
       <Cards/>
-      <Scroll/>
     </div>
   )
 }
