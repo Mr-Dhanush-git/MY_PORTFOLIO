@@ -45,36 +45,39 @@ const Heromodel = () => {
 
 
   return (
-    <div className='relative bottom-140 scale-75 right-10'
+    <div className=' flex justify-center items-center overflow-hidden relative right-20 h-[649px]'
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      <video
-        ref = {video1Ref}
-        className={`
-          w-full h-full object-contain scale-100
-          transition-transform duration-200
-          ${hover ? "opacity-0" : "opacity-100"}
-        `}
-        src="videos/video1.mp4"
-        muted
-        playsInline
-        preload='auto'/>
+      <div className='relative w-[500px] h-[659px] right-25 bottom-7'>   
+        <video
+          ref = {video1Ref}
+          className={`
+            absolute -top-10
+            transition-transform duration-200
+            ${hover ? "opacity-0 z-0" : "opacity-100 z-10"}
+          `}
+          src="videos/video1.mp4"
+          muted
+          playsInline
+          preload='auto'/>
 
 
-      <video
-        ref={video2Ref}
-        className={`
-          absolute inset-0
-          w-full h-full object-contain
-          transition-transform duration-200 scale-100
-          ${hover ? "opacity-100" : "opacity-0"}
-        `}
-        src="/videos/video3.mp4"
-        muted
-        playsInline
-        preload="auto"
-      />
+        <video
+          ref={video2Ref}
+          className= {`
+           absolute -top-10
+            transition-transform duration-200
+            ${hover ? "opacity-100 z-10" : "opacity-0 z-0"}
+          `}
+          
+          src="/videos/video3.mp4"
+          muted
+          playsInline
+          preload="auto"
+        />
+
+      </div>
 
     </div>
   )

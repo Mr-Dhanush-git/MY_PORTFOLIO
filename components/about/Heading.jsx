@@ -2,7 +2,7 @@ import React from 'react'
 
 const Heading = () => {
   return (
-    <div  className='relative bottom-165 px-15'>
+    <div  className='relative z-[9999999] bottom-165 px-15'>
       <div className='text-[10px] font-[CustomMontserrat] italic font-bold '>
         <span className='border  rounded-full px-2 py-1'>DREAM BIG START SMALL</span>
       </div>

@@ -2,6 +2,7 @@
 
 import React, { useRef } from 'react'
 import Herotext from './Herotext'
+import Heromodel from './Heromodel'
 
 const HeroCard = () => {
 
@@ -46,10 +47,10 @@ const HeroCard = () => {
     
 
   return (
- 
-        <div  className='relative right-185 top-45 w-[650px]'>
+        
+        <div  className='relative  w-[650px] flex justify-between items-center  left-30'>
             
-            <div ref = {tiltRef} className=" relative min-h-[400px] w-full transition-transform duration-200 ease-out transform-gpu z-90 " >    
+            <div ref = {tiltRef} className=" relative min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-90 " >    
                 <Herotext/>
                 <div className='transition-transform  duration-200 ease-out transform-gpu absolute h-50 w-full rounded-2xl  bg-black/30 left-50 top-50 blur-2xl pointer-events-none'></div>
 
@@ -75,6 +76,9 @@ const HeroCard = () => {
                 ></div>
 
             </div>
+            {/* <div>
+                <Heromodel/>
+            </div> */}
         </div>
 
 

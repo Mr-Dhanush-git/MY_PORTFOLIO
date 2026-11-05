@@ -11,17 +11,22 @@ export default function Home() {
   return (
     <LoadingPage> 
       <main>
-          <div className="header_parent flex bg-[#fafafa]">
+          <div className="header_parent bg-[#fafafa]">
             <Header/>
-            <Navbar/>
             <Hero/>
+            <About/>  
           </div>
 
-          <div className="">
-            <About/>
-          </div>
+  
+
 
       </main>
     </LoadingPage>
   );
 }
+// page -> header , hero , about
+// header -> headerleft , navbar , headerright
+// hero -> heroCard , heromodel
+// about(relative) -> title , cards with props , scroll (position absolute)
+// 
+// 

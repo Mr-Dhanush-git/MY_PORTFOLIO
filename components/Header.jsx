@@ -5,6 +5,7 @@ import { GoArrowUpRight } from "react-icons/go";
 import React, { useState , useRef } from 'react'
 import { roles , socialLinks ,} from '../constants/node'
 import { useGSAP } from '@gsap/react'
+import Navbar from './Navbar';
 
 const Header = () => {
   const tagRef = useRef(null);
@@ -60,16 +61,16 @@ const Header = () => {
 
   return (
 
-    <header className='lg:block hidden relative w-full px-[80px] py-[30px] z-[90]'>
+    <header className='lg:block hidden relative px-[80px] py-[30px] z-[100]  h-20   '>
 
     <div className='flex justify-between items-center'>
       {/* left part */}
-      <div className='flex items-center gap-1'>
+      <div className='flex items-center gap-1 '>
         <span className='font-montserrat tracking-[0.04em] italic text-2xl'>Dhanush</span>
-      <div className='relative top-1 bg-gray-500 w-1.5 h-1.5 rounded-full'></div>
+      <div className='relative top-1 bg-gray-500 w-1.5 h-1.5 rounded-full '></div>
 
 
-        <div className='relative top-1 overflow-hidden '>
+        <div className='relative top-1 overflow-hidden'>
 
           <span className='text-[16px] text-transparent italic block whitespace-nowrap'>
           </span>
@@ -88,10 +89,15 @@ const Header = () => {
           </div>
         </div>
       </div>
+      
+      {/* cneter */}
+      <div>
+            <Navbar/>
+      </div>
 
 
       {/* right part */}
-      <nav className = "relative left-150 flex justify-between items-center">
+      <nav className = "flex justify-between items-center">
         
         <div className = "flex justify-between items-center">
           <div className = "relative rounded-full p-1">

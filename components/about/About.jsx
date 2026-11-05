@@ -9,6 +9,10 @@ const About = () => {
     <div>
       <Heading/>
       <Cards/>
+
+      <div className='svg'>
+        <Scroll/>
+      </div>
     </div>
   )
 }
