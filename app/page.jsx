@@ -10,16 +10,12 @@ import About from "../components/about/About";
 export default function Home() {
   return (
     <LoadingPage> 
-      <main>
+      <main className="relative flex flex-col">
           <div className="header_parent bg-[#fafafa]">
             <Header/>
             <Hero/>
-            <About/>  
           </div>
-
-  
-
-
+            {/* <About/>   */}
       </main>
     </LoadingPage>
   );
