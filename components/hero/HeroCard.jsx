@@ -48,17 +48,19 @@ const HeroCard = () => {
 
   return (
         
-        <div  className='relative  w-[650px] flex justify-between items-center  left-30'>
+        <div  className='relative  w-full max-w-[650px] flex items-center '>
             
-            <div ref = {tiltRef} className=" relative min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-90 " >    
+            <div ref = {tiltRef} className=" relative min-h-[350px] sm:min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-20 " >    
                 <Herotext/>
                 <div className='transition-transform  duration-200 ease-out transform-gpu absolute h-50 w-full rounded-2xl  bg-black/30 left-50 top-50 blur-2xl pointer-events-none'></div>
 
-                <div ref = {cardRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} className='z-30 relative min-h-[400px] w-full  rounded-[2.2rem] border 
+                <div ref = {cardRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} className='z-30 relative min-h-[350px] sm:min-h-[400px] w-full  rounded-[2.2rem] border 
                     border-black/[0.025] 
                     bg-[#f6f5f1] 
                     backdrop-blur-[50px] 
-                    px-10 py-7 
+                    px-6
+                    sm:px-10 
+                    py-7 
                     shadow-[0_8px_25px_rgba(0,0,0,0.08)]
                 '
                 ></div>

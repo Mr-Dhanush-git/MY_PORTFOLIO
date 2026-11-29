@@ -126,7 +126,7 @@ const Header = () => {
 
               <div
                 ref = {ref}
-                className = "absolute flex flex-col px-6 py-3  bg-gradient-to-tl to-[#bfbfbe] from-[#9d9c9c] via-[#ccc7c7] border border-zinc-500 z-[999] rounded-3xl opacity-0  scale-0 origin-top-left  top-full  mt-2"
+                className = "absolute flex flex-col px-6 py-3  bg-gradient-to-tl to-[#bfbfbe] from-[#9d9c9c] via-[#ccc7c7] border border-zinc-500 z-[999] rounded-3xl opacity-0  scale-0 origin-top-left top-full  mt-2"
                 >
                 {socialLinks.map((social , ind) => (
                   <a

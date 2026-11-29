@@ -45,16 +45,21 @@ const Heromodel = () => {
 
 
   return (
-    <div className=' flex justify-center items-center overflow-hidden relative right-20 h-[649px]'
+    <div className='relative w-full h-[700px] sm:h-[550px] lg:h-[650] flex justify-center items-center overflow-visible'
       onMouseEnter={handleMouseEnter}
       onMouseLeave={handleMouseLeave}
     >
-      <div className='relative w-[500px] h-[659px] right-25 bottom-7'>   
+      <div className='relative w-[600px] h-[700px] max-w-[500px] flex justify-center items-center'>   
         <video
           ref = {video1Ref}
           className={`
-            absolute -top-10
-            transition-transform duration-200
+            absolute 
+            inset-0
+            w-full 
+            h-full 
+            object-contain
+            scale-110
+            transition-opacity duration-200
             ${hover ? "opacity-0 z-0" : "opacity-100 z-10"}
           `}
           src="videos/video1.mp4"
@@ -66,8 +71,14 @@ const Heromodel = () => {
         <video
           ref={video2Ref}
           className= {`
-           absolute -top-10
-            transition-transform duration-200
+           absolute 
+           inset-0
+           w-full
+           h-full
+           object-contain
+           scale-110
+           transition-opacity
+            duration-200
             ${hover ? "opacity-100 z-10" : "opacity-0 z-0"}
           `}
           
