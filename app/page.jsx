@@ -10,12 +10,14 @@ import About from "../components/about/About";
 export default function Home() {
   return (
     <LoadingPage> 
-      <main className="relative w-full overflow-x-clip overflow-x-clip">
-          <div className="relative w-full min-h-screen flex flex-col bg-[#fafafa]">
-            <Header/>
+      <main className="relative w-full overflow-x-clip ">
+          <div className="relative w-full h-screen flex flex-col bg-[#fafafa] overflow-hidden">
+            <div className="shrink-0">
+              <Header/>
+            </div>
             <Hero/>
           </div>
-            {/* <About/>   */}
+            <About/>  
       </main>
     </LoadingPage>
   );

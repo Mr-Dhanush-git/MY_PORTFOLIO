@@ -48,7 +48,7 @@ const HeroCard = () => {
 
   return (
         
-        <div  className='relative  w-full max-w-[650px] flex items-center '>
+        <div  className='relative  w-full max-w-[650px] translate-x-25 flex items-center -translate-y-6 lg:-translate-y-8'>
             
             <div ref = {tiltRef} className=" relative min-h-[350px] sm:min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-20 " >    
                 <Herotext/>
