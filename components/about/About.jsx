@@ -6,7 +6,7 @@ import Cards from './Cards'
 
 const About = () => {
   return (
-    <div>
+    <div className=''>
       <Heading/>
       <Cards/>
 

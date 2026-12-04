@@ -1,8 +1,44 @@
+import { div } from 'motion/react-client'
 import React from 'react'
+// import card from '../constants/node.js'
 
-const NewbieCard = () => {
+const NewbieCard = ({card}) => {
   return (
-    <div className="row bg-[#deded5] z-1 rounded-2xl h-110 w-120 p-6 flex flex-col gap-2 font-[CustomMontserrat] italic relative -top-110 left-230"> </div>  
+    <article className='relative z-10 w-full max-w-[480px] min-h-[360px] rounded-2xl bg-[#deded5] p-7 md:p-9 flex flex-col gap-5 font-[CustomMontserrat] shadow-sm'>
+        <div className='flex items-center justify-between'>
+          <span className='text-sm font-bold opacity-50'>
+            JOURNEY / {card.no.padStart(2,'0')}
+          </span>
+
+          {/* <span className='text-xs border border-black/30 rounded-full px-3 py-1'>
+              0{card.no} -- 05
+          </span> */}
+        </div>
+
+        <h2 className='text-2xl md:text-3xl font-bold italic leading-tight'>
+          {card.heading}
+        </h2>
+
+        <p className='text-sm md:text-base leading-relaxed text-black/70'>
+            {card.content}
+        </p>
+
+        {card.highlights?.length > 0 && (
+          <div className='mt-auto pt-4 border-t border-black/20'>
+            <ul className='flex flex-col gap-2'>
+                {card.highlights.map((item, index) => (
+                  <li 
+                    key = {index}
+                    className='text-sm font-medium flex gap-2'>
+                    <span>↗</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        )}
+
+    </article>  
   )
 }
 
