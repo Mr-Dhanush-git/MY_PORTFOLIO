@@ -31,7 +31,9 @@ const LoadingPage = ({children}) => {
 
           className = {`fixed inset-0 z-[100] bg-white transition-transform duration-[1200ms] ease-[cubic-bezier(0.76,0,0.24,1)]
 
-          ${isExiting ? '-translate-y-full':'translate-y-0'}
+          ${isExiting ? '-translate-y-full':'translate-y-0'
+            // isExiting ? '-translate-x-full':'translate-x-0'
+          }
           `}
           >
           <Loading

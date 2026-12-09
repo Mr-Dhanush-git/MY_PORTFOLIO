@@ -4,7 +4,7 @@ const Heading = () => {
   return (
     <div  className='relative px-17'>
       <div className='text-[10px] font-[CustomMontserrat] italic font-bold '>
-        <span className='border  rounded-full px-2 py-1'>DREAM BIG START SMALL</span>
+        <span className='border  rounded-full px-2'>DREAM BIG START SMALL</span>
       </div>
       <div className='font-bold font-[CustomMontserrat] italic text-[clamp(40px,5vw,60px)] max-w-full'>
         About Me (&) My Journey

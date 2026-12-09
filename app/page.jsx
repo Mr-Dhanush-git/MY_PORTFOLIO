@@ -9,9 +9,9 @@ import About from "../components/about/About";
 
 export default function Home() {
   return (
-    <LoadingPage> 
-      <main className="relative w-full overflow-x-clip ">
-          <div className="relative w-full h-screen flex flex-col bg-[#fafafa] overflow-hidden">
+    <LoadingPage className="bg-[#f3f3f3d3]"> 
+      <main className="relative w-full overflow-x-clip bg-[#f3f3f3d3]">
+          <div className="relative w-full h-screen flex flex-col  overflow-hidden">
             <div className="shrink-0">
               <Header/>
             </div>

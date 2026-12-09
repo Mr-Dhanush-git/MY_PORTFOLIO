@@ -4,7 +4,7 @@ import React from 'react'
 
 const NewbieCard = ({card}) => {
   return (
-    <article className='relative z-10 w-full max-w-[480px] min-h-[360px] rounded-2xl bg-[#deded5] p-7 md:p-9 flex flex-col gap-5 font-[CustomMontserrat] shadow-sm'>
+    <article className='relative z-10 w-full max-w-[430px] min-h-[360px] rounded-2xl bg-[#deded5] p-7 md:p-9 flex flex-col gap-5 font-[CustomMontserrat] shadow-sm'>
         <div className='flex items-center justify-between'>
           <span className='text-sm font-bold opacity-50'>
             JOURNEY / {card.no.padStart(2,'0')}

@@ -2,6 +2,7 @@ import { GoHome } from "react-icons/go";
 import { RiComputerLine } from "react-icons/ri";
 import { CgProfile } from "react-icons/cg";
 import Heading from "../components/about/Heading";
+import { MdHeight } from "react-icons/md";
 
 const roles = [
   "designer",
@@ -48,7 +49,7 @@ const aboutCards = [
     no: "2",
     heading : "Learning to think beyond the obvious.",
     content: "Somewhere along the way, I discovered that programming was more than writing code. It was about breaking complex problems into smaller pieces and finding efficient solutions. I started exploring Data Structures and Algorithms, gradually developing my understanding of problem-solving patterns and algorithmic thinking.Every problem became an opportunity to think differently.",
-    highlights: ["500+ DSA problems solved 5+ Core problem-solving areas", "- Arrays, Dynamic Programming and Graphs.", "- Trees, Backtracking and Sliding Window.", "- Python as a primary problem-solving language."]
+    highlights: ["500+ DSA problems solved 5+ Core problem-solving areas", " Arrays, Dynamic Programming and Graphs.", "   Trees, Backtracking and Sliding Window.", " Python as a primary problem-solving language."]
   },
 
   {
@@ -75,6 +76,48 @@ const aboutCards = [
  
 ]
 
+export const aboutImages = [
+  {
+    id: 1,
+    src: "/images/aboutimgs/reading.png",
+    alt: "Reading",
+    top: "%",
+    left: "20%",
+    width: "600px",
+    height: "600px",
+    glow: "180px",
+  },
+  {
+    id: 2,
+    src: "/images/aboutimgs/coffee.png",
+    alt: "Drinking coffee",
+    top: "18%",
+    left: "45%",
+    width: "700px",
+    height: "700px",
+    glow: "220px",
+  },
+  {
+    id: 3,
+    src: "/images/aboutimgs/sitting.png",
+    alt: "Sitting",
+    top: "58%",
+    left: "54%",
+    width: "400px",
+    height: "700px",
+    glow: "240px",
+  },
+  {
+    id: 4,
+    src: "/images/aboutimgs/ceo.png",
+    alt: "Creative projects",
+    top: "77%",
+    left: "15%",
+    width: "700px",
+    height: "700px",
+    glow: "200px",
+  },
+];
 
-export { roles, navLinks, socialLinks, aboutCards };
+export { roles, navLinks, socialLinks, aboutCards , aboutImages };
 

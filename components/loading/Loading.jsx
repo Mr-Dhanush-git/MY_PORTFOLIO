@@ -65,7 +65,7 @@ const Loading = ({onComplete}) => {
 
       {/* Loader */}
       <div className="mt-6 h-[2px] w-full overflow-hidden rounded-full bg-black/10 md:w-[420px]">
-        <div ref= {loadRef} className="h-full w-0 rounded-full bg-black" />
+        <div ref= {loadRef} className="h-full w-full rounded-full bg-black" />
       </div>
 
     </div>
