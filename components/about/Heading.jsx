@@ -1,17 +1,52 @@
-import React from 'react'
+"use client";
+
+import { useRef } from "react";
+import gsap from "gsap";
+import { SplitText } from "gsap/all";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
+
+gsap.registerPlugin(SplitText, ScrollTrigger, useGSAP);
 
 const Heading = () => {
+  const headingRef = useRef(null);
+
+  useGSAP(() => {
+    const split = new SplitText(".about-title", {
+      type: "chars",
+    });
+
+    gsap.from(split.chars, {
+      yPercent: 100,
+      opacity: 0,
+      duration: 1,
+      ease: "expo.out",
+      stagger: 0.04,
+
+      scrollTrigger: {
+        trigger: headingRef.current,
+        start: "top 75%",
+        toggleActions: "play None None none",
+      },
+    });
+
+    return () => split.revert();
+
+  }, { scope: headingRef });
+
   return (
-    <div  className='relative px-17'>
-      <div className='text-[10px] font-[CustomMontserrat] italic font-bold '>
-        <span className='border  rounded-full px-2'>DREAM BIG START SMALL</span>
+    <div ref={headingRef} className=" relative px-15">
+      <div className="text-[10px] font-[CustomMontserrat] italic font-bold">
+        <span className="border rounded-full px-2 py-1">
+          DREAM BIG START SMALL
+        </span>
       </div>
-      <div className='font-bold font-[CustomMontserrat] italic text-[clamp(40px,5vw,60px)] max-w-full'>
+
+      <div className="about-title font-[CustomMontserrat] font-bold italic text-[clamp(40px,5vw,60px)]">
         About Me (&) My Journey
       </div>
-
     </div>
-  )
-}
+  );
+};
 
-export default Heading
+export default Heading;
