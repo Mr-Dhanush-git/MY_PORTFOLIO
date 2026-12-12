@@ -15,7 +15,7 @@ const NewbieCard = ({card}) => {
           </span> */}
         </div>
 
-        <h2 className='text-2xl md:text-3xl font-bold italic leading-tight '>
+        <h2 className='text-2xl md:text-3xl font-bold italic leading-tight duration-500 ease-out hover:scale-[1.05] hover:translate-x-1'>
           {card.heading}
         </h2>
 

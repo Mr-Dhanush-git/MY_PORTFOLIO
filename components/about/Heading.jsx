@@ -35,14 +35,14 @@ const Heading = () => {
   }, { scope: headingRef });
 
   return (
-    <div ref={headingRef} className=" relative px-15">
+    <div ref={headingRef} className=" relative px-15 ">
       <div className="text-[10px] font-[CustomMontserrat] italic font-bold">
-        <span className="border rounded-full px-2 py-1">
+        <span className="border rounded-full px-2 ">
           DREAM BIG START SMALL
         </span>
       </div>
 
-      <div className="about-title font-[CustomMontserrat] font-bold italic text-[clamp(40px,5vw,60px)]">
+      <div className="about-title font-[CustomMontserrat] font-bold italic text-[clamp(60px,6vw,70px)]">
         About Me (&) My Journey
       </div>
     </div>
