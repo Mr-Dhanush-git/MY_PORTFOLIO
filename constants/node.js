@@ -119,5 +119,64 @@ export const aboutImages = [
   },
 ];
 
-export { roles, navLinks, socialLinks, aboutCards , aboutImages };
+
+export const techStack = [
+  {
+    id: 1,
+    name: "Python",
+    logo: "/images/techimages/Python.png",
+    category: "Programming Language",
+  },
+  {
+    id: 2,
+    name: "Flask",
+    logo: "/images/techimages/Flask.png",
+    category: "Python Framework",
+  },
+  {
+    id: 3,
+    name: "Django",
+    logo: "/images/techimages/Django.png",
+    category: "Python Framework",
+  },
+  {
+    id: 4,
+    name: "FastAPI",
+    logo: "/images/techimages/FastAPI.png",
+    category: "Python Framework",
+  },
+  {
+    id: 5,
+    name: "React JS",
+    logo: "/images/techimages/React.png",
+    category: "JavaScript Library",
+  },
+  {
+    id: 6,
+    name: "Next.js",
+    logo: "/images/techimages/Next.js.png",
+    category: "React Framework",
+  },
+  {
+    id: 7,
+    name: "Tailwind CSS",
+    logo: "/images/techimages/Tailwind CSS.png",
+    category: "CSS Framework",
+  },
+  {
+    id: 8,
+    name: "MySQL",
+    logo: "/images/techimages/MySQL.png",
+    category: "Relational Database",
+  },
+  {
+    id: 9,
+    name: "Git",
+    logo: "/images/techimages/Git.png",
+    category: "Version Control",
+  },
+];
+
+
+export { roles, navLinks, socialLinks, aboutCards , aboutImages ,techStack };
 

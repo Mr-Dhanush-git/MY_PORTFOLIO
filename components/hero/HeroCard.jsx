@@ -1,5 +1,4 @@
 'use client'
-
 import React, { useRef } from 'react'
 import Herotext from './Herotext'
 import Heromodel from './Heromodel'
