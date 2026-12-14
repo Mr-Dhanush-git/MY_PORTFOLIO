@@ -25,6 +25,19 @@
     font-style: normal;
 } */
 
+/* .tech-char {
+    display: inline-block;
+    position: relative;
+    transition: all 0.5s ease-out;
+}
+
+.tech-char:hover {
+    color: #6d6e6e ;
+    transform: translateX(4px) scale(1.05);
+} */
+
+
+
 *{
     font-family: CustomMontserrat;
 }

@@ -26,7 +26,7 @@ const Heading = () => {
       scrollTrigger: {
         trigger: headingRef.current,
         start: "top 75%",
-        toggleActions: "play None None none",
+        toggleActions: "play none none none",
       },
     });
 
@@ -35,9 +35,9 @@ const Heading = () => {
   }, { scope: headingRef });
 
   return (
-    <div ref={headingRef} className=" relative px-15 ">
+    <div ref={headingRef} className=" relative px-15 py-1 ">
       <div className="text-[10px] font-[CustomMontserrat] italic font-bold">
-        <span className="border rounded-full px-2 ">
+        <span className="about-title small-title border bg-gray-200 rounded-full px-2 py-1">
           DREAM BIG START SMALL
         </span>
       </div>

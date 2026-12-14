@@ -46,7 +46,7 @@ const Techcard = ({ name, logo, category }) => {
 
 
   return (
-    <div className='w-full'> 
+    <div className='tech-card w-full'> 
 
         <div className='relative h-[100px]  w-full'>
 
