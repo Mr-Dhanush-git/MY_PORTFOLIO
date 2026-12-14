@@ -5,10 +5,13 @@ import TechGrid from './TechGrid'
 
 const Techstack = () => {
   return (
-    <div>
+    <section
+      id = "techstack"
+      className='relative min-h-screen w-full bg-[] flex flex-col'
+    >
       <Heading/>
       <TechGrid/>
-    </div>
+    </section>
   )
 }
 

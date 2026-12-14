@@ -66,38 +66,38 @@ const Techcard = ({ name, logo, category }) => {
                         onMouseMove={handleMouseMove} 
                         onMouseLeave={handleMouseLeave}  
                         className=' 
-                                z-30 relative min-h-[30px] h-full sm:min-h-[40px] w-full  rounded-[2.2rem] border 
+                                z-30 relative min-h-[100px] flex items-center gap-4 h-full sm:min-h-[40px] w-full  rounded-[2.2rem] border 
                                 border-black/[0.15] 
                                 bg-[#f6f5f1] 
                                 backdrop-blur-[50px] 
-                                px-6
+                                px-5
                                 sm:px-10 
                                 py-7 
                                 shadow-[0_8px_25px_rgba(0,0,0,0.08)]
                             '
-                            >
-                                {/* technology logo */}
-                                <div className='relative h-14 w-14 shrink-0 rounded-xl flex items-center justify-between gap-5'>
-                                    <Image 
-                                        src={logo}
-                                        alt={`${name} logo`}
-                                        width={48}
-                                        height={48}
-                                        className='object-contain'
+                            >   
+                                <div className='w-full h-full flex items-center gap-4'>
+                                    <div className='gap-4 h-12 w-12 shrink-0'>
+                                        <Image 
+                                            src={logo}
+                                            alt={`${name} logo`}
+                                            width={48}
+                                            height={48}
+                                            className='object-contain'
 
-                                    ></Image>
-                                    <div className='flex-1 min-w-0 text-lg font-bold font-[CusomMonteserrat]'>
-                                        {name}
+                                            ></Image>
                                     </div>
+                                    
+                                        <div className='flex-1 min-w-0 text-lg font-bold font-[CusomMontserrat]'>
+                                            {name}
+                                        </div>
 
-                                    {/* category */}
-                                    <span className=' shrink-0 rounded-lg bg-black/[0.05] px-3 py-1.5 text-xs text-black/50 whitespace-nowrap'>
-                                        {category}
-                                    </span>
+                                        {/* category */}
+                                        <span className=' shrink-0 rounded-lg bg-black/[0.05] px-3 py-1.5 text-xs text-black/50 whitespace-nowrap'>
+                                            {category}
+                                        </span>
                                 </div>
-
-                                {/* tech name */}
-
+      
                             </div>
                             {/* Offset Backing Plate */}
                             <div             
