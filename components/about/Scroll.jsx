@@ -39,7 +39,7 @@ const Scroll = () => {
           start: 'top 50%',
           end: "bottom bottom",
           scrub: 1,
-          markers:true,
+          // markers:true,
         },
       });
     },{

@@ -5,6 +5,8 @@ import LoadingPage from "../components/loading/LoadingPage";
 import About from "../components/about/About";
 import Heading from "../components/techstack/Heading";
 import Techstack from "../components/techstack/Techstack";
+import Project from "../components/projects/Project";
+import Footer from "../components/footer/Footer";
 
 
 
@@ -20,7 +22,9 @@ export default function Home() {
             <Hero/>
           </div>
             <About/>
-            <Techstack/>  
+            <Techstack/>
+            <Project/>  
+            <Footer/>
       </main>
     </LoadingPage>
   );

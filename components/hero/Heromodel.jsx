@@ -23,22 +23,41 @@ const Heromodel = () => {
   useEffect(() => {
 
     if (video2Ref.current) {
-      video2Ref.current.playbackRate = 1.4;
+      video2Ref.current.playbackRate = 1.5;
     }
   }, []);
 
-  const handleMouseEnter = () => {
-    const video = video2Ref.current;
+  const handleMouseEnter = async () => {
+  const video = video2Ref.current;
 
-    if (!video) return;
+  if (!video) return;
 
+  try {
     video.currentTime = 0;
-    video.play();
+    await video.play();
 
-    setHover(true);
-  };
+    if (video.requestVideoFrameCallback) {
+      video.requestVideoFrameCallback(() => {
+        setHover(true);
+      });
+    } else {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => setHover(true));
+      });
+    }
+  } catch (error) {
+    console.error('Unable to play hover video:', error);
+  }
+};
 
   const handleMouseLeave = () => {
+    // const video = video2Ref.current;
+
+    // if (video) {
+    //   video.pause();
+    //   video.currentTime = 0;
+    // }
+
     // setHover(false);
   };
 
@@ -51,44 +70,27 @@ const Heromodel = () => {
     >
       <div className='relative h-full aspect-[4/5] shrink-0 max-h-full overflow-hidden'>   
         <video
-          ref = {video1Ref}
-          className={`
-            absolute 
-            inset-0
-            w-full 
-            h-full 
-            object-contain
-            object-center
-            scale-[1.12]
-            -translate-y-6
-            transition-opacity duration-200
-            ${hover ? "opacity-0 z-0" : "opacity-100 z-10"}
-          `}
-          src="videos/video1.mp4"
-          muted
-          playsInline
-          preload='auto'/>
-
+            ref={video1Ref}
+            className={`absolute inset-0 w-full h-full object-contain object-center
+              scale-[1.12] -translate-y-6 transform-gpu
+              transition-opacity duration-700 ease-in-out
+              ${hover ? 'opacity-0 z-10' : 'opacity-100 z-10'}`}
+            src="/videos/video6.mp4"
+            muted
+            playsInline
+            preload="auto"
+        />
 
         <video
-          ref={video2Ref}
-          className= {`
-           absolute 
-           inset-0
-           w-full
-           h-full
-           object-contain
-           scale-[1.12]
-           -translate-y-6
-           transition-opacity
-            duration-200
-            ${hover ? "opacity-100 z-10" : "opacity-0 z-0"}
-          `}
-          
-          src="/videos/video3.mp4"
-          muted
-          playsInline
-          preload="auto"
+            ref={video2Ref}
+            className={`absolute inset-0 w-full h-full object-contain
+              scale-[1.12] -translate-y-6 transform-gpu
+              transition-opacity duration-700 ease-in-out
+              ${hover ? 'opacity-100 z-20' : 'opacity-0 z-20'}`}
+            src="/videos/video6.mp4"
+            muted
+            playsInline
+            preload="auto"
         />
 
       </div>

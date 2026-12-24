@@ -37,7 +37,7 @@ const Heading = () => {
   return (
     <div ref={headingRef} className=" relative px-15 py-1 ">
       <div className="text-[10px] font-[CustomMontserrat] italic font-bold">
-        <span className="about-title small-title border bg-gray-200 rounded-full px-2 py-1">
+        <span className="small-title border bg-gray-200 rounded-full px-2 py-1">
           DREAM BIG START SMALL
         </span>
       </div>

@@ -18,7 +18,7 @@ const Heading = () => {
       });
 
       split.chars.forEach((char) => {
-        char.classList.add('tech-char')
+        char.classList.add('techchar')
       })
 
   
