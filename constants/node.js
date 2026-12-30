@@ -181,36 +181,36 @@ export const techStack = [
 export const projects = [
   {
     id: 1,
-    name: "Project One",
+    name: "Crafted Pour",
     description: "A short description of the project.",
     image: "/images/Proimages/mojito.png",
-    link: "craftedpour-zeta.vercel.app",
+    link: "https://craftedpour-zeta.vercel.app/",
     github: "https://github.com/Mr-Dhanush-git/Mojo_Cocktails",
     tech: ["React.js", "Tailwind CSS"],
   },
   {
     id: 2,
-    name: "Project Two",
+    name: "sample pro 2",
     description: "Another project description.",
     image: "/images/Proimages/lenzcart.png",
-    link: "craftedpour-zeta.vercel.app",
+    link: "https://craftedpour-zeta.vercel.app/",
     github: "https://github.com/Mr-Dhanush-git/Mojo_Cocktails",
     tech: ["FastAPI","nextjs"],
   },
 
   {
     id: 3,
-    name: "Project Three",
+    name: "Sample pro 2",
     description: "Another project description.",
     image: "/images/Proimages/tempo.png",
-    link: "craftedpour-zeta.vercel.app",
+    link: "https://craftedpour-zeta.vercel.app/",
     github: "https://github.com/Mr-Dhanush-git/Mojo_Cocktails",
     tech: ["React.js", "Tailwind CSS"],
   },
 
   {
     id: 4,
-    name: "Project Four",
+    name: "Sample pro 4",
     description: "Coming soon.",
     // image: ,
     // link: ,

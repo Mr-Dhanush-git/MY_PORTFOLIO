@@ -49,7 +49,16 @@ const Scroll = () => {
   );
 
   useEffect (()=> {
-    const lenis = new Lenis()
+    const lenis = new Lenis({
+        anchors: {
+          offset: 0,
+        },
+        duration: 2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      })
+      
+      window.lenis = lenis;
+
 
     lenis.on("scroll" , ScrollTrigger.update)
 
@@ -63,6 +72,7 @@ const Scroll = () => {
     return () => {
       gsap.ticker.remove(tickerCallBack);
       lenis.destroy();
+      delete window.lenis;
     }
 
   },[]);

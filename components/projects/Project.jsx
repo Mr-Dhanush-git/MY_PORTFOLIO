@@ -5,7 +5,7 @@ import ProjectSlider from './ProjectSlider'
 
 const Project = () => {
   return (
-    <section className='relative w-full min-h-screen bg-[#141414] flex flex-col'>
+    <section id='projects' className='relative w-full min-h-screen bg-[#141414] flex flex-col'>
       <ProjectSlider />
     </section>
   )

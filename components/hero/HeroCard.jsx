@@ -47,13 +47,13 @@ const HeroCard = () => {
 
   return (
         
-        <div  className='relative  w-full max-w-[650px] translate-x-25 flex items-center -translate-y-6 lg:-translate-y-8'>
+        <div  className='relative  w-full max-w-[650px] translate-x-0 lg:translate-x-25  flex items-center translate-y-0 lg:-translate-y-6 lg:-translate-y-8 sm:-translate-y-6'>
             
-            <div ref = {tiltRef} className=" relative min-h-[350px] sm:min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-20 " >    
+            <div ref = {tiltRef} className=" relative min-h-[250px] sm:min-h-[350px] lg:min-h-[400px]  w-full transition-transform duration-200 ease-out transform-gpu z-20 " >    
                 <Herotext/>
                 <div className='transition-transform  duration-200 ease-out transform-gpu absolute h-50 w-full rounded-2xl  bg-black/30 left-50 top-50 blur-2xl pointer-events-none'></div>
 
-                <div ref = {cardRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} className='z-30 relative min-h-[350px] sm:min-h-[400px] w-full  rounded-[2.2rem] border 
+                <div ref = {cardRef} onMouseMove={handleMouseMove} onMouseLeave={handleMouseLeave} className='z-30 relative min-h-[250px] sm:min-h-[350px] lg:min-h-[400px] w-full  rounded-[2.2rem] border 
                     border-black/[0.025] 
                     bg-[#f6f5f1] 
                     backdrop-blur-[50px] 
@@ -69,9 +69,11 @@ const HeroCard = () => {
                     z-10
                     absolute 
                     inset-0 
-                    translate-x-3  
-                    bg-[#1111] 
-                    translate-y-3 
+                    translate-x-[8px]
+                    lg:translate-x-3  
+                    bg-[#bebcbcf5] 
+                    translate-y-[10px]
+                    lg:translate-y-3 
                     rounded-[2.2rem]
                     '
                 ></div>

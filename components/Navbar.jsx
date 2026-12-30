@@ -7,42 +7,42 @@ import { GoArrowUpRight } from 'react-icons/go'
 import { usePathname } from 'next/navigation'
 
 const Navbar = () => {
+  const navRef = useRef(null)
   const bgRef = useRef()
   const [activeId , setActiveId] = useState("home")
-  const pathname = usePathname()
+
 
   useEffect(() => {
-    const path = pathname.replace("/","") || "home"
-    const element = document.getElementById(activeId)
+      const element = navRef.current?.querySelector(
+        `a[data-nav="${activeId}"]`
+      )
 
     if (!element || !bgRef.current) return
-    
-    const width = element.getBoundingClientRect().width
+
+    const width = element.offsetWidth
     const offsetLeft = element.offsetLeft
 
     const padding = 19
 
-    bgRef.current.style.left = `${offsetLeft- padding}px`
-    bgRef.current.style.width = `${width + padding*2}px`
+    bgRef.current.style.left = `${offsetLeft - padding}px`
+    bgRef.current.style.width = `${width + padding * 2}px`
 
-  },[activeId])
-
+  }, [activeId])
 
 
   return (
-    <nav className='fixed top-5 left-1/2 -translate-x-1/2 flex justify-between items-center  gap-9 border border-black-50  rounded-4xl px-6 py-1 pr-1   bg-gradient-to-b from-white via-[#e2e2e2] to-[#c7c4c4]  z-[100]'>
+    <nav ref={navRef} style={{ cursor: 'auto' }} className='fixed top-4 sm:top-5 left-1/2 -translate-x-1/2 flex justify-between items-center gap-3 sm:gap-4 md:gap-9 w-max max-w-[calc(100vw-20px)] border border-black-50  rounded-4xl px-6 pr-1 py-1   bg-gradient-to-b from-white via-[#e2e2e2] to-[#c7c4c4]  z-[100]'>
         {navLinks.map((nav , ind) => (
             <a
-            id = {nav.name.toLowerCase()}
-            key = {nav.name}
-            href={nav.href}
-            onClick={() => setActiveId(nav.name.toLowerCase())}
-            className={`relative z-10 flex justify-between items-center gap-2 ${
+              data-nav={nav.name.toLowerCase()}
+              key={nav.name}
+              href={nav.href}
+              onClick={() => setActiveId(nav.name.toLowerCase())}
+              className={`relative z-10 flex  justify-between items-center gap-2 ${
                 activeId === nav.name.toLowerCase()
                   ? "text-white"
                   : "text-black"
               }`}
-            // font-[CustomMontserrat]
             >
             <span className='block tooltipParent'>
               {nav.logo}

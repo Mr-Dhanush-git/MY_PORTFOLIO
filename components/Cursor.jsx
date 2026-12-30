@@ -1,148 +1,84 @@
+
 'use client'
 import React, { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 
 const Cursor = () => {
-
-    const nameRef = useRef(null)
     const defaultCurRef = useRef(null)
     const pointerCurRef = useRef(null)
 
-    
-
     useEffect(() => {
-        const moveCursor = (e) => {
 
-            gsap.set(defaultCurRef.current, {
+        const moveCursor = (e) => {
+            gsap.set([defaultCurRef.current, pointerCurRef.current], {
                 xPercent: -50,
                 yPercent: -50,
             })
 
-            gsap.set(pointerCurRef.current, { 
-                xPercent: -50, 
-                yPercent: -50, 
-            })
-
             gsap.to(defaultCurRef.current, {
-                x: e.clientX, 
+                x: e.clientX,
                 y: e.clientY,
-
-                duration:0.15,
+                duration: 0.15,
                 ease: 'power3.out',
             })
 
             gsap.to(pointerCurRef.current, {
-                x:e.clientX,
-                y:e.clientY,
+                x: e.clientX,
+                y: e.clientY,
                 duration: 0.15,
-                ease: 'power3.out'
-            })
-
-            gsap.to(nameRef.current, {
-                x : e.clientX,
-                y : e.clientY,
-                duration: 0.15,
-                ease: 'power1.inOut'
-            })
-
-            
-        }
-
-        const handleME = () => {
-            gsap.to(defaultCurRef.current, {
-                opacity: 0,
-                duration: 0.2,
-            })
-
-            gsap.to(pointerCurRef.current, {
-                opacity: 1,
-                duration: 0.2,
+                ease: 'power3.out',
             })
         }
 
-        const handleML = () => {
-            gsap.to(defaultCurRef.current, {
-                opacity: 1,
-                duration:0.2,
-            })
+const handlePointerOver = (e) => {
+    const link = e.target.closest('a, button')
 
-            gsap.to(pointerCurRef.current, {
-                opacity: 0,
-                duration: 0.2,
-            })
+    if (link) {
+        gsap.to(defaultCurRef.current, { opacity: 0, duration: 0.2 })
+        gsap.to(pointerCurRef.current, { opacity: 1, duration: 0.2 })
+    }
+}
 
-        }
+const handlePointerOut = (e) => {
+    const fromLink = e.target.closest('a, button')
+    const toLink = e.relatedTarget?.closest?.('a, button')
 
-        const links = document.querySelectorAll('a, button')
+    if (fromLink && !toLink) {
+        gsap.to(defaultCurRef.current, { opacity: 1, duration: 0.2 })
+        gsap.to(pointerCurRef.current, { opacity: 0, duration: 0.2 })
+    }
+}
 
-        links.forEach((link) => {
-            link.addEventListener('mouseenter', handleME)
-            link.addEventListener('mouseleave', handleML)
-        })
-        
-        window.addEventListener('mousemove' , moveCursor)
+window.addEventListener('mousemove', moveCursor)
 
-        return () => {
-            window.removeEventListener('mousemove' , moveCursor)
+document.addEventListener('pointerover', handlePointerOver)
+document.addEventListener('pointerout', handlePointerOut)
 
-            links.forEach((link) => {
-            link.removeEventListener('mouseenter', handleME)
-            link.removeEventListener('mouseleave', handleML)
-        })
-            
-        }
+return () => {
+    window.removeEventListener('mousemove', moveCursor)
 
-    },[])
-    
+    document.removeEventListener('pointerover', handlePointerOver)
+    document.removeEventListener('pointerout', handlePointerOut)
+}
+    }, [])
 
+    return (
+        <>
+            <img
+                ref={defaultCurRef}
+                src="/images/cursor.png"
+                alt=""
+                className="fixed top-0 left-0 w-[40px] h-[40px] pointer-events-none z-[1100]"
+            />
 
-  return (
-
-    <>
-
-    <img
-        ref={defaultCurRef}
-        src="/images/cursor.png"
-        alt=""
-        className='fixed
-        top-0 left-0  
-        w-[40px] h-[40px]
-        pointer-events-none
-        z-[110]' 
-    />   
-
-
-    <img 
-        ref = {pointerCurRef}
-        src="/CustomCursor/Gear5/gear5pointer.png" alt="" 
-        className='fixed 
-        top-0 left-0  
-        w-[40px] h-[40px] 
-        pointer-events-none
-        opacity-0
-        z-[110]'
-    />   
-
-
-    {/* <div
-        ref = {nameRef}
-        className='z-[110] 
-        absolute 
-        top-2 left-3 
-        pointer-events-none 
-        bg-gray-300 text-black 
-        px-2 py-1 rounded-2xl 
-        font-montserret 
-        italic 
-        text-[10px]'
-        >
-        Dhanush
-
-    </div> */}
-
-    </>
-
-  )
+            <img
+                ref={pointerCurRef}
+                src="/CustomCursor/Gear5/gear5pointer.png"
+                alt=""
+                className="fixed top-0 left-0 w-[40px] h-[40px] pointer-events-none opacity-0 z-[1100]"
+            />
+        </>
+    )
 }
 
 export default Cursor
